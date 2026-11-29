@@ -83,8 +83,8 @@
       obsidian
       spotify
       pnpm
-      nodejs_22
-      yt-dlp
+      nodejs_26
+      (yt-dlp.override { jsRuntime = nodejs_26; })
       vlc
       fastfetch
       konsave

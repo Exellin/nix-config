@@ -86,6 +86,7 @@ in
       "editor.codeActionsOnSave": {
         "source.fixAll.eslint": "explicit"
       },
+      "editor.hover.delay": 1500,
     }
   '';
 

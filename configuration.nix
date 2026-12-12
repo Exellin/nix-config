@@ -95,6 +95,7 @@
       tauon
       postgresql_18
       vivaldi
+      claude-code
     ];
   };
 
@@ -112,6 +113,9 @@
       enable = true;
     };
     kdeconnect = {
+      enable = true;
+    };
+    partition-manager = {
       enable = true;
     };
   };
